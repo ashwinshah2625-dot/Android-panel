@@ -1,0 +1,6 @@
+{
+  "name": "Headshot Panel",
+  "description": "Free Fire MAX sensitivity optimizer, interactive aim trainer, custom HUD presets, device performance advisor, and offline profile manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
